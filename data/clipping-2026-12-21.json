@@ -1,0 +1,549 @@
+{
+  "generated_at": "2026-12-21T18:08:54.122889",
+  "window_hours": 72,
+  "total_raw": 649,
+  "total_unique": 542,
+  "total_aprovadas_fonte": 77,
+  "total_aprovadas_final": 24,
+  "by_category": {
+    "HOMEBUILDERS": 12,
+    "MALLS": 12
+  },
+  "by_source": {
+    "Folha de S.Paulo": 2,
+    "Estadão": 7,
+    "Exame": 3,
+    "Money Times": 1,
+    "ADVFN": 1,
+    "InvestNews": 1,
+    "Bloomberg Línea Brasil": 2,
+    "Valor Investe": 1,
+    "InfoMoney": 1,
+    "Forbes Brasil": 1,
+    "SpaceMoney": 2,
+    "Valor Econômico": 1,
+    "Mercado&Consumo": 1
+  },
+  "stats_per_keyword": {
+    "Cyrela": 1,
+    "CYRE3": 0,
+    "EZ Tec": 1,
+    "Eztec": 1,
+    "EZTC3": 0,
+    "Even construtora": 1,
+    "EVEN3": 2,
+    "Helbor": 10,
+    "HBOR3": 0,
+    "Mitre Realty": 5,
+    "MTRE3": 2,
+    "Moura Dubeux": 10,
+    "MDNE3": 1,
+    "Melnick": 2,
+    "MELK3": 0,
+    "Lavvi": 1,
+    "LAVV3": 0,
+    "LPS Brasil": 0,
+    "Lopes corretora": 1,
+    "LPSB3": 0,
+    "Trisul": 1,
+    "TRIS3": 1,
+    "Cury construtora": 2,
+    "CURY3": 1,
+    "Direcional Engenharia": 4,
+    "DIRR3": 3,
+    "MRV Engenharia": 4,
+    "MRVE3": 11,
+    "Plano&Plano": 1,
+    "PLPL3": 1,
+    "Construtora Tenda": 10,
+    "TEND3": 16,
+    "imóveis residenciais": 58,
+    "mercado imobiliário residencial": 64,
+    "FGTS habitação": 32,
+    "Minha Casa Minha Vida": 100,
+    "construtora Brasil": 11,
+    "incorporadora imobiliária": 8,
+    "lançamentos imobiliários": 20,
+    "VSO vendas sobre oferta": 0,
+    "INCC": 6,
+    "Caixa habitacional": 27,
+    "crédito imobiliário": 38,
+    "SFH sistema financeiro habitação": 4,
+    "LIG letra imobiliária garantida": 7,
+    "poupança SBPE": 5,
+    "Iguatemi Empresa": 9,
+    "IGTI11": 0,
+    "Allos shoppings resultados": 4,
+    "ALOS3": 0,
+    "Multiplan": 10,
+    "MULT3": 0,
+    "JHSF": 9,
+    "JHSF3": 0,
+    "LOG Commercial Properties": 0,
+    "LOGG3": 1,
+    "BR Properties": 7,
+    "BRPR3": 0,
+    "São Carlos Empreendimentos": 2,
+    "SCAR3": 0,
+    "GLP logística Brasil": 5,
+    "Bresco logística": 2,
+    "BRCO11": 10,
+    "BRC logística": 0,
+    "Prologis Brasil": 0,
+    "Cyrela Commercial Properties": 0,
+    "CCPR3": 0,
+    "JFL Living": 0,
+    "Vitacon": 0,
+    "General Shopping": 3,
+    "GSHP3": 0,
+    "Hines real estate": 0,
+    "HSI gestora imobiliária": 0,
+    "shopping center Brasil": 25,
+    "galpão logístico": 10,
+    "lajes corporativas": 8,
+    "escritórios São Paulo": 60,
+    "fundo imobiliário shopping": 5,
+    "vacância escritórios": 3,
+    "ABL área bruta locável": 0,
+    "cap rate imóveis": 2,
+    "NOI shopping": 1
+  },
+  "ia_ativa": true,
+  "news": [
+    {
+      "title": "Painel S.A.: Erick Jacquin e Mitre Realty planejam criar um empório gastronômico - Folha de S.Paulo",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeGV4RVc3NmRwdDZ6X3dhckRDLUFWWm8xTEJfOFAxMW96LXlpUHhhX2pkbUVQOFlmRTRNempLM1NwWUdsa2xKVXZNWllFMEdoeHNHa0hBb0N4XzBkZGNlVVdpTnBGSkk3bkIxRWZLNUVieXd4UWVNeWFwRWRFc0VPVk42RlhPMHZna09wOGZwWVdYWl9IaXBvRGdmOWhXTzljOV95aGRHWldYbDRHcWN2UEVOQzktaHBycldQWmNvQXJZQ1VCc184?oc=5",
+      "source": "Folha de S.Paulo",
+      "pub_date": "2026-12-18T21:15:00+00:00",
+      "search_term": "Mitre Realty",
+      "category": "HOMEBUILDERS",
+      "sugestao_ia": "LIKELY_KEEP",
+      "fonte_prioritaria": true
+    },
+    {
+      "title": "Eztec incorpora subsidiárias e simplifica estrutura por trasparência aos empreendimentos - Estadão",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORnVCOFFRSWJ0WnR0ZEl6a0ZJQU56bnhRSWp0N3JobWlNQnZPUlhYcFZSV3RzOE9RMHJ0NW9DUS1zSHBJelNlZ19fN3Q5WG1pSXQ1WUsteXJKdFI0cDlkLUFvZkdyUDhVd0YwdHN1Y3NIeFI3NVUyeWoxeHdPdGItaTFXbFgwN3gydHZDRkgzMUlCc3FELW5CRzNBUC1fdHBIRW90NE5yU2JfeGNWQ1NScThMYzg0MWVwSzY1b0pnbzZlcm9HZzVwNVZXV0hkeDFG?oc=5",
+      "source": "Estadão",
+      "pub_date": "2026-12-21T11:55:20+00:00",
+      "search_term": "EZ Tec",
+      "category": "HOMEBUILDERS",
+      "sugestao_ia": "LIKELY_KEEP",
+      "fonte_prioritaria": true
+    },
+    {
+      "title": "O fim da isenção de LCI, LCA, CRI e CRA e o que as emissões de 2026 mostram sobre a nova regra - Estadão",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYTVyaDdJMTU1bnVBTlJTM0JpMnNZZ0tEUkE2NTRvR3RoRURWUWhRMWhSTmtvQ0F4MWpvWS1LU2ROY2dYOWhnZmtlaHBBUWVkVmhrajhFMEVRanhtem9CcXRUaHdrWEsyZW0wS2s2dVZwSU5tSFZPMzFCbGZKTE5ZT3BWcDF5Yi1IQ0xycjBlRG90MkVvdHdOeEM5VjdfZ1hiUURBVUpkZWhhVENrT29xa19tMWlJSTdaMS1DTWJTNzl3NXhybG5rdHBjcTJ0VVV0R0lhOWFsNnZGMzNhUDd3alNR0gHnAUFVX3lxTE1CT19OenY5dnFhdmpFc09OcVFSWnRFOHlsVDh0RmFWZE4yMnNETDFIYUdUay04UUVQYTE0ekJIUjNEUzU2RWJLVUhOZjBDQUN3NTJZaWhoUDdyaGU1RnF1ZFNtSDJMVnl6ZjN4VDNGRXBLYXVPWWdlRlAtblRuaWFheGhieFdHRXE5YXVuMWxhRWprLUhYV0JUN0hPc3pUemRyUWpYUVBPcjBXa2tocjliNDRpR3VuZnNZS245NjE4YWhNSVluOEJYZC1HTVgybk9tczJOa01aVVEyU3lja3R6YUxaS2d6aw?oc=5",
+      "source": "Estadão",
+      "pub_date": "2026-12-21T17:40:15+00:00",
+      "search_term": "crédito imobiliário",
+      "category": "HOMEBUILDERS",
+      "sugestao_ia": "LIKELY_KEEP",
+      "fonte_prioritaria": true
+    },
+    {
+      "title": "Último terreno de frente para o mar levou a Melnick a Jurerê com projeto de R$ 2,5 bi - Exame",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdmlkQ0lMd1U4QnE0SjBzZFBpWmNHRHhXazVOQ3VJRmtzcmRzanJFM096ZHUxT21VbExSNk1LVXFEclBDN0h5dVZRN3RDVEZycjJKS1ZGYktmRE1yNjJqZk1UdGdSOE9mN3VtMWdPaUhRUndkd2c5V3J1SUlISXZXQXNjNWRyb3RzNFpqTHkydjNmZkhHUmI2SWVEaFVRSFJMYzJZeEh5akYtSVJsdGZ2TzZneEItNlZWclBlby1WNA?oc=5",
+      "source": "Exame",
+      "pub_date": "2026-12-21T13:05:40+00:00",
+      "search_term": "Melnick",
+      "category": "HOMEBUILDERS",
+      "sugestao_ia": "LIKELY_KEEP",
+      "fonte_prioritaria": true
+    },
+    {
+      "title": "Tenda (TEND3) aprova venda de carteira de recebíveis de até R$ 350 milhões - Money Times",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVDNHVk1xTHBDODQya2V5V1c2Q1JMUDMydGVmXzdtYUtvMWFaZHNBeThRTU5xWTJjX1ozR180U0J6TlVGWDAyOWZVY25wT1dGRkpZWVNBcTZrelFPRFdWMlU1dWdZUnpsbFQ3aUlBb1FBT0doY2dIc1ZKTm9SY0JhQTgwWjhJeUJHbUljM1RXX2EteG9lRzJOWDlJdERpNTlOd1dIVw?oc=5",
+      "source": "Money Times",
+      "pub_date": "2026-12-19T11:23:00+00:00",
+      "search_term": "Construtora Tenda",
+      "category": "HOMEBUILDERS",
+      "sugestao_ia": "LIKELY_KEEP",
+      "fonte_prioritaria": false
+    },
+    {
+      "title": "Tecnisa anuncia mudança na presidência e define Renato Nigri como novo CEO - ADVFN",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMVlfVjJFRVFxUVRpZ0ZieGctZHdybjFDOXNERVJiUkswQ2haMkd1YVdKOGQxYjFVMkRmM3BnbDMwR1VqQ2FCZzhlcThZYndNSWpqeGVmanNaMHlhVWR4QjhTNk04LU9IVzNTYkczandJWEswTUxLb2lWYmctUW44cDBGRzZmWDRMcXNxODhROUNNMnhKS0ZvU3NmQkJPNElsQlNUVUcxUjJscVlHZjBj?oc=5",
+      "source": "ADVFN",
+      "pub_date": "2026-12-21T12:56:24+00:00",
+      "search_term": "incorporadora imobiliária",
+      "category": "HOMEBUILDERS",
+      "sugestao_ia": "LIKELY_KEEP",
+      "fonte_prioritaria": false
+    },
+    {
+      "title": "Multiplan: Esperamos um final de ano muito forte nos shoppings, diz Peres - Estadão",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZUZJTVFzWnB5S01TWjJZTWVaNjFKWnhrNkdyV2RFZEMwS201WlBmSERDaXJISW1LSVRXekdIeTF3RmhNTFd4bVpjUVNxRkhYTkNGenFwQ2Z2YUFXdHllV0RrNUw0RXBnZS0zRjBsUGdZUXFYeFQ0Zm5ZTmFZLWs2Sy16cEI5VGdQQXF5N2hQeUZYeFYzVGFuSWh6cC1fS1hvdzVQcUJUMlp1UnpNcW1rQ21QTXBLNW1saWc?oc=5",
+      "source": "Estadão",
+      "pub_date": "2026-12-20T12:16:47+00:00",
+      "search_term": "Multiplan",
+      "category": "MALLS",
+      "sugestao_ia": "LIKELY_KEEP",
+      "fonte_prioritaria": true
+    },
+    {
+      "title": "JHSF conclui venda de ativos imobiliários por R$ 5,235 bi para o FII JHSF Capital - Estadão",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNXzlqWksxMkpHeHFuVzBzSEtXb1JfZGU4NDk4bjJBLXhzTUJpUEFFTE5HczlmdXpDZmI3dDcxdEZjLW5yS3Z1ZGtGbHhnZmhqR1Z1QjAzYWFldHZ6T3JLdUxXZUljcWNzYUU3NkR3eW9YN1BtNlptN3dUYVdJT3RBV1JIeU1OakNGcHAtampBaDdUUlFJaDh0S0RKZFRMLUJFeUUwUnlVc3AtQjZPenVuTzhLSENxSUg0NEdqRnh4THRhNXQy?oc=5",
+      "source": "Estadão",
+      "pub_date": "2026-12-21T00:49:37+00:00",
+      "search_term": "JHSF",
+      "category": "MALLS",
+      "sugestao_ia": "LIKELY_KEEP",
+      "fonte_prioritaria": true
+    },
+    {
+      "title": "Supermercado dará lugar a shopping de R$ 320 milhões com 100 lojas no Rio de Janeiro - Exame",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSXlseVBTTmIwUFRUOUh3STB5NjJfNnl3Z3JzSlp0azlpUUpIWkJ3bVItY1RKYWNQWGhTem5Xb1NUSm4ya0gyaWprNEp6M0lSaENWM3cwM3BGSldkaWZ1a1VjTWYyNnFxSnlORTF4Rl9VcWhUMWdyai10RTdWWGloSkwxU3JVOTYzNjhIdGN3ejBma1VycVdLaXBIZUFrVGt6YXMxdVNFRWxGYjJrd21ZeXNOcw?oc=5",
+      "source": "Exame",
+      "pub_date": "2026-12-20T11:02:52+00:00",
+      "search_term": "shopping center Brasil",
+      "category": "MALLS",
+      "sugestao_ia": "LIKELY_KEEP",
+      "fonte_prioritaria": true
+    },
+    {
+      "title": "JHSF prepara complexo de US$ 1,5 bilhão em Punta del Este, no Uruguai - InvestNews",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLUphQ3JHbDZPNkpPZXQ5blRIaFVtZ19memp2RUwyNUFxZExkcFZMdXpOcUg4X2JvQ29BZFg3N3BVOGU3cktoeHFUWVoyRHdoTzJHQ25JdEd1emk1Rkxfb19hN0s3bDltUmhXS09uSnFKTkFFc2lCUWtnVGduUUM5SHo3d014ODdpVnlfR21kZWtIWlZMZFFUd1Y4Zmx4NWY4YUlha9IBqgFBVV95cUxORVBzd2wwWUpNQWNXTW5YTXQ3OTBVU3ZjZG9CT3E3R2REXzdBVndlTDNoUXhUUi1ETTFtSXZ2MlFHaDNWSE1iVkk0Zy1IM0NkZmtnMllwcGxkdTVaeUxsSmR1SWQzTU9hZzFrUlo2c1F2eFNXc1pCcUFqYVhQVUE1ZlpyamhteVJRdU5NMEp6Z1NyelM4T1NpRUtkTUJWTWkxSUtTZmlrSThLUQ?oc=5",
+      "source": "InvestNews",
+      "pub_date": "2026-12-21T15:03:22+00:00",
+      "search_term": "imóveis residenciais",
+      "category": "MALLS",
+      "sugestao_ia": "LIKELY_KEEP",
+      "fonte_prioritaria": false
+    },
+    {
+      "title": "Shopping Leblon aposta no consumo de alta renda para atingir R$ 2 bi em vendas em 2027 - Bloomberg Línea Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS0J4dTBxSURNczFCVXVLOHpOSmFXR0tpVnVhQVJna2Q5TjhOX2h4NjFydFNJZTdfQzd4bEVIYlNOMWlIR1ZrcUxTRUJOUHRsRlJRMHdZNEpKWU85UHhjVkFuSEdfQ0Nvay00OFlRdVlQY3NaQmp3WEhxaUJPNTl1bWRLLVBMTXBQV0VLMzNLR0t0cDV0NEZpU1Y0Y2Z1TnY2ZW0zZmVldDRoV3ZoQXNjQkNuaURTZU5ZZWYtY1M3eEtnNjcyZFp3b9IB3AFBVV95cUxNdkh4VDVvRjRaQXl5dDNsZTN3MjRXYUE0ZEtzSVNQQTJkbFhJYzZUNTFKZ0xqZ1NIU1FZV2ZRQWdqMFhPSUVBV1kyRldvZUxEc0xPM2NGaF9SalhpT0d2YmJidXdxbFdOUVV1YV9FUlFWMGhMM05tczRzODBuYlV4bHZ3OTltRHhSWE8zRnFpOFdvWjhHdl9IakRVS1NxeVZKRDBXNmtKMlJMZDUwY0Rwb2UwOWJiWmx2ZGVfZzFpeHA4VUJGYmRHTXMzYkNjYXRuOXl4blNZdmxuZGdw?oc=5",
+      "source": "Bloomberg Línea Brasil",
+      "pub_date": "2026-12-21T09:13:20+00:00",
+      "search_term": "Allos shoppings resultados",
+      "category": "MALLS",
+      "sugestao_ia": "LIKELY_KEEP",
+      "fonte_prioritaria": false
+    },
+    {
+      "title": "Minha Casa, Minha Vida: quem poderá financiar imóveis de maior valor ou pagar menos juros em 2027? - Valor Investe",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQOWYzdzBuRzVSVVBsTG1mbDljQVhKTHFraEwzOUJaLWtxa2xFeUxhTmN3b0V0ZU1vdlJQbGF2MFVFT3d4R3RiS2hHazlWNEZGaW1nc3hoWTFzcFFWVk0yVy03cFZLTkJDNDE5Vmd1ZkxINjNJaDZpVDVWbkdFdGc0MjNZSDM3TnpYT3JBTHMtQXd4TU1BWEt6bGM4eHM0emtxT29KWUgtR29nemRYNTBKTy1VNXR5UE80YnNLZUhLM0N6OHFUWThNOWdKd1ZzTjRhbUdKRFFsLXBLOEV1c0s1Rnp2TEp0aDMxSHFuOXR3ajdWVnVnNGY1ZVFhb3PSAYsCQVVfeXFMTTlCSEY1eWpaQVVKQVUwNDZrZVFHMlAwc1UzXzYtNU5EcFVuQUZCUlZlbnRsekIwcWNwUk84NkVkX2FRUXBIN00yQmV6bEc4b2Y3eTFkeGVJa1JteWZuQWpZU254bWhSOGY3WFJ2T3RvNm5xejBGSzhfRjFJU2cwRkVzaUkzQ0w3RF9ZZnRlUVFjUk9CN3VJRklfZFJHbzMyMWxWY1VrQVo2QWMwVmNTWlFvbXF2V1RhSFEydTlQMzR5OUMzei12VlFOWlRpRDdXTkxwZ281dTBDVWg3UzZEUHltTnQ4QWJZTDgwUGVSRlNPRWd5aE9xU3VYTE1pSmJIdlpWNGx2emNUVmg0?oc=5",
+      "source": "Valor Investe",
+      "pub_date": "2026-12-18T18:23:21+00:00",
+      "search_term": "FGTS habitação",
+      "category": "HOMEBUILDERS",
+      "sugestao_ia": "UNCERTAIN",
+      "fonte_prioritaria": true
+    },
+    {
+      "title": "'Faria Lima cearense' ganha prédio torcido com andares de R$ 9,5 milhões - Exame",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSF93SVA1N29IMTRlcHlKTUwxV2JhWmpGNGFMX05KRGRYNkN2aUl1V0FDRWl3bkZfamsza3doX1ZzV3lOMTZVM0RQcUxlV0tyTjVYODZCZTdnR1h5SVdPQkVPU3dDUkljd0w4dlpMVFZHMWlVVGJiQ1kyTWQyQXVuMFB2SEJrdTZrWGxJdzJEYXNvTWlGb3A5ODhtQkhjc0VvRzdCUEZrWkMxSGk1c3A0?oc=5",
+      "source": "Exame",
+      "pub_date": "2026-12-19T11:07:37+00:00",
+      "search_term": "lajes corporativas",
+      "category": "HOMEBUILDERS",
+      "sugestao_ia": "UNCERTAIN",
+      "fonte_prioritaria": true
+    },
+    {
+      "title": "MRV (MRVE3): venda de ativos avança, mas ritmo lento e perdas preocupam; ação cai 7% - InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT1dBZWo0V2hLUUNfTm5oOE0zOUFyMk1oSDZoa2VLZTU0TXY0cHVFTDRrNkxmUzZhd3E2Ull5XzVtMTRScU91X3oxNlcydXVnSEVsSXJwR2w4NUVibGY3Ujdrb09MUkxnUk52U3kzX2dwVTE5VXloMWxsZ0UyMWJfaWxUVXNoWEpoTXBBQ2JTTHJnTzNBT2tNN2Fqb19VNVVrbU42Y1VjT2RVNTNzcm9VdUh2QVRiUdIBuwFBVV95cUxPUEVZelZBS3lRU1hocXJNWXJiUkIzSHZzdzRNVjlmVFJvZ2FPbFJNcTRNMndtWElWdXFZdERDaE4zMFZxVDdjQWVXeEhteTNDSjd6eTV3V3p6czFlZS1FSHJEM2RyMjJwT0lydHJRb3dTeUNKZXpBcEpkQlJOc1Fzd2c3aWZsc0ZabUpCZzJoVk1HbHI3YWotVTNLTFRSZTNMVnV2Q1l2djNtOGFGUnVOTjFka0dRbzZOMEtB?oc=5",
+      "source": "InfoMoney",
+      "pub_date": "2026-12-18T21:26:01+00:00",
+      "search_term": "MRVE3",
+      "category": "HOMEBUILDERS",
+      "sugestao_ia": "UNCERTAIN",
+      "fonte_prioritaria": false
+    },
+    {
+      "title": "Prédios Sustentáveis com Certificação LEED Valorizam até 33% Mais e Têm Quase Metade da Vacância Média, Mostra Binswanger - Forbes Brasil",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1h6TnNKTm1tekN3THhZUjJyX1ByZWxFcWljckpOUDhqdWdUS3FPMlcyS0NEUlNEd1R6X2tzVGFFSFN2NzNJeUh3U00wbWF6cXVkY09FaWo2dnBKX0UzXzU2YWZ2VURRTUY3YTFJc0lpS0UweVpWSEdzY2IzR21sWk9ucXk3M0N6VDFPQ1UzX2Z0Z2pTT0FRcmdyYm9kV1B5S252YzJFUWE2WHRlSHZR?oc=5",
+      "source": "Forbes Brasil",
+      "pub_date": "2026-12-21T08:00:00+00:00",
+      "search_term": "lajes corporativas",
+      "category": "HOMEBUILDERS",
+      "sugestao_ia": "UNCERTAIN",
+      "fonte_prioritaria": false
+    },
+    {
+      "title": "HGRE11 compra fatia de prédio do Nubank e o Spot Leblon - SpaceMoney",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzdRZVRsQUdUbEZYTDl2UjU3NlJnd3ZwLWlVMnRIRlVRcVZPeFNPWHBlMUdUTUpOTjVrRXZsaW1VSlZELTVmX1YzcXYwSnZ4S0NVaW1WaU9SU2RXbXZiR3VjWDQxbjBZMU00RHNzVU9PWmZGYUYxNnNqQ3FRTUFoTTh6NkVjbjIxd2NQa1ZWMlhoSm55b0cwMDczQlZxdw?oc=5",
+      "source": "SpaceMoney",
+      "pub_date": "2026-12-18T18:28:35+00:00",
+      "search_term": "lajes corporativas",
+      "category": "MALLS",
+      "sugestao_ia": "UNCERTAIN",
+      "fonte_prioritaria": false
+    },
+    {
+      "title": "Direcional | DIRR3 - Ações na bolsa - Valor Econômico",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzWmg5d2dfR2hUeUI1blY3N0tFTkNZb0stYTVrc0dCTVlNM09WYnhFUjRWMmFkc1pMWkRFTFYyaWNEMzBWMW1ZTjNFcl9HV0ZDdGkycE1ITVRCcG84NkpnMkQ2SGNIZS15a1JLTVFtRlE?oc=5",
+      "source": "Valor Econômico",
+      "pub_date": "2026-12-18T18:30:00+00:00",
+      "search_term": "Direcional Engenharia",
+      "category": "HOMEBUILDERS",
+      "sugestao_ia": "LIKELY_DROP",
+      "fonte_prioritaria": true
+    },
+    {
+      "title": "Ibovespa e dólar fecham semana em queda; veja os destaques da Bolsa - Estadão",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQTNCTHlXMUdsWTd5WmQyMWY5U0RYYnZCU0I2ZW04QVhaLVlaQS1CTHNfUnI3SEh1QjVmMFlGYlRtaHpkcDNqclp5MDlJLUdETnVENXhnZ2xOeVdaVkVjcDRLOHZScERZb2VQODd5bTZYUWdnQVJENi1DdzdJTWdwUW1FNmxXMmJ0bTNydVEwYVN3dFdSVFZLVlhpOTcybndVM01LQzFaY21JemxkRXJlbHY2aXlsMzhiZVo1dWVLeTJPUUQ5MjVpY9IByAFBVV95cUxQQTNCTHlXMUdsWTd5WmQyMWY5U0RYYnZCU0I2ZW04QVhaLVlaQS1CTHNfUnI3SEh1QjVmMFlGYlRtaHpkcDNqclp5MDlJLUdETnVENXhnZ2xOeVdaVkVjcDRLOHZScERZb2VQODd5bTZYUWdnQVJENi1DdzdJTWdwUW1FNmxXMmJ0bTNydVEwYVN3dFdSVFZLVlhpOTcybndVM01LQzFaY21JemxkRXJlbHY2aXlsMzhiZVo1dWVLeTJPUUQ5MjVpYw?oc=5",
+      "source": "Estadão",
+      "pub_date": "2026-12-18T21:27:00+00:00",
+      "search_term": "MRVE3",
+      "category": "HOMEBUILDERS",
+      "sugestao_ia": "LIKELY_DROP",
+      "fonte_prioritaria": true
+    },
+    {
+      "title": "Shoppings terão horários especiais até o Natal; veja atendimento na reta final - Folha de S.Paulo",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNm1zbkx3SjVjMmF1eTRCdnExYnVyQnc2cDJtb251SUx5bWg5ejY5N0NyenBycVBkcTA4Zm9qdXA1VDBMalhkSHFiUXNSdmVCd3VQR2NsOEFJVVJFU2dSamdwVWpBQzJnTWk4eS11UXptMklOUlgwaWU0RWtEeG8td19hXzU5S0daQWtXNmhlNnBFN2JuVXZEYjdmOFZwWkF4UjFsdXJicEc2ZDJVZmw5aV9LZWFibm50YkpsTUVOS1BDUUltX1RsVQ?oc=5",
+      "source": "Folha de S.Paulo",
+      "pub_date": "2026-12-19T07:00:00+00:00",
+      "search_term": "shopping center Brasil",
+      "category": "MALLS",
+      "sugestao_ia": "LIKELY_DROP",
+      "fonte_prioritaria": true
+    },
+    {
+      "title": "Petrobras paga dividendos na semana do Natal junto com Isa Energia e Enel; veja o calendário - Estadão",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTUlaUDBZTHRGMGh2MzZPTEdGR0syMktBckgyOUZ3Sm82MkItTmF2eHBFOFJuajIwaDV4V0dTVmRBazlrcTFPcDJqamg2TndlcFNUQlhfZlhzb3lOcXNJcl95X3NBaHpybnVjbFZ5bWNRLVJCdzFIc0VHbklJNWNhc3d0TkhZbjJwUXNBN2pWN09UQjE3dnZXRmhhc29WZlUtQWZWM1VXMDBJTjVEUGEzQVJhSy1ES0NlT3R4SWVmVlExeHViMUtzekU4Z2JLRHZPbWNkb2VXamk4UU5QU1HSAeMBQVVfeXFMTUlFeUhiTW05Yml6X3B0NE1hZHFRQTRvVk52bTNpTVdtT3lnNGpOaU95aVF2U1VaZ3NaRmdhZVVicnQ2WVgtM0h5b2ZPcUpMRGxzdUJ5SmkyMTkweldBYXhTclRMQ1hwdzBFUGhZOW5GNktxZlhvZ19pMGJhVHB5MlgydUNzY1U4VGdCc0pLN25rTk9XRU1iQjJ1RkNUdW4zclY3a1pzZHNwVUNEdmc3OGRHaDBuZjFCbEs3WFlhbmF1NkpGX2NTZFRHem1pX3BDMGJGTFl6NU4wdWtid3BzTkQ5ZUk?oc=5",
+      "source": "Estadão",
+      "pub_date": "2026-12-19T12:30:00+00:00",
+      "search_term": "Multiplan",
+      "category": "MALLS",
+      "sugestao_ia": "LIKELY_DROP",
+      "fonte_prioritaria": true
+    },
+    {
+      "title": "Obra do maior centro logístico da Shopee no Brasil fica pronta - Estadão",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONXpNYjVTS2c4cnJ3ck9HZnlTNHdWTUlVWlBLTVdqeTFkdnI4aml1X2prYmZ2NDE5a21wZlpSdm5WOUZlRWlEYngwbWlDVU1vRy1RR3dzczBIN3dpVlZrWVpMQXFJV0JCMGlwckNtczRyTHJmOEhrTklwci1BcnF6SUZwR19zWmwzSnVQWWJYN01TMzFrNTc4Qi0wQThTaDNjVXE5WV81R3FES0VrTXV1cHl6RVYyUdIBuwFBVV95cUxOODlEdmVaU1V4ZWZjWkhmUG5tcG15MndRV3ZZclFHckFVRElYdkZZOFcyUll6RGMySmo1SmZnLW1qTG43ZTRCMU9OOEowcjAtUmxVbm1XckRtTW5tc19uS3JjeGV5RVVnYXd6SnNzSlJmZjQwLVdrR0JGT1ZXWmVkeEoyVDFaMktxTkdCTDFMWVk0RGZtZVl3RmRKOEQ3SDRKNEh1eHZILWJFTTQ1R0VRMnlSRWJkQWhTS2hr?oc=5",
+      "source": "Estadão",
+      "pub_date": "2026-12-20T07:59:00+00:00",
+      "search_term": "GLP logística Brasil",
+      "category": "MALLS",
+      "sugestao_ia": "LIKELY_DROP",
+      "fonte_prioritaria": true
+    },
+    {
+      "title": "C6 usa 1ª loja física, no Morumbi Shopping, como vitrine e laboratório do banco digital - Bloomberg Línea Brasil",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYmd6Vjl3bVREMHpqQk1iVnF6VFE0SnVBb1oyZnE2SkVFX01OWC1kX3NFa19FNi1CbzhpY1AxcUpwYnY4TGNKTmptMU9lT2pnNy16NnBrQnFHeFRfZzJYM0o1RXpzUWtvVXVIQjdHLW1MdlM4ZnhOcTEzRVlhU1V4UktFMHdLeFhKOEhleENrV0lYU3BzYmZRcloyN0s2WjFiN3BmUkdKckh4QzMtWFZFTTV4VU1NSGhKdGc2QjZuaXljY3VpYkl30gHbAUFVX3lxTFBjdVZKdTg3OHQ0WDdUSTFKcnpuY0YxNDBrcGNSZW45Tk1CWWgzTUg1NjA0TXB4UndJV09rTmd4TENEZzBGOHZCQjR1ZmJwNm8xMWVqc1R4YTBIQlRfdmZHVlZkdnJhU2k3bnFpUHJVVkRYb2JxZmJoYlRncDgyTHhoN3RnWllldXlySTVfblNnVkM3cktCbHo1d09Na2NpbHRHSkRiWFl1dFp2SE9NZGhUZEx1RDN0SHBjbzkyenFCNldQc0U1TjZONUJYMW0wTmFRZWhxeVExcXM0Yw?oc=5",
+      "source": "Bloomberg Línea Brasil",
+      "pub_date": "2026-12-18T22:47:45+00:00",
+      "search_term": "shopping center Brasil",
+      "category": "MALLS",
+      "sugestao_ia": "LIKELY_DROP",
+      "fonte_prioritaria": false
+    },
+    {
+      "title": "GPA tem novo Comitê Estratégico Financeiro; confira outras mudanças - Mercado&Consumo",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVzVkcU5EYnh0ZWFhTmk2U2NXaHZYd0tMdTVFYkZaY2dVWGZCMXVqZzJPY1lSNDZiX1prLXNPbTJXSE1xV296ekFEdWN3Szlnb3c4SWo2dkdDTTZSNV96NWltczZ1T0VpcFZRYzFzUXdxSVE0MnExM3VNSTB4NWJrNG4wbnhucDV2dmZZaUhPMUN6dXZXYkRXV2F0WHRaQm1GN21nR29oMURIa1gtOWZKNnBaVGlVTmvSAbwBQVVfeXFMTko4RjJralhHUXpCV0h2cTRXS1lOZVRlTFA5d0JLQkNWeFpOU0wxQXRuYXloX1g5b1Y3S3ZiMTk3MXA0SGwtSWplOXhVakJ6RnlWdjhubjNtU01Rd1N0RXFxMS1GMWtzOTd6MXA4Q1Z5eVFLQklHSUtGLS0tY0dHT3pDNl9QLU5mR1IxQW0zcHZfOElOLUQtbVA1eWd3V29xdnRhRll0UEpheW5pVHRaWTJKZ2FhWnVWNHhpWjY?oc=5",
+      "source": "Mercado&Consumo",
+      "pub_date": "2026-12-19T10:00:39+00:00",
+      "search_term": "shopping center Brasil",
+      "category": "MALLS",
+      "sugestao_ia": "LIKELY_DROP",
+      "fonte_prioritaria": false
+    },
+    {
+      "title": "SPGM11 busca R$ 28,64 milhões em nova oferta - SpaceMoney",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLUI5aVpnYS00czUtLXB1VG1CYjNtbVFPSThYYm9HR3Zvd0RYTklDdXNMcHh1RVRyeko3YloxNXdZSmNZTTl2VEdPcXNHbnR5UG5neWlVa3BCUWh0WWdfdThLeHZnLXgyd0xYd0tOTEhUeUhTSmtSSGRaa3kxLTZBdUNYY3RlLVVUYjNNUFgxcW1YTkNwVlZPOExNVmlheWJuZnNr?oc=5",
+      "source": "SpaceMoney",
+      "pub_date": "2026-12-20T13:08:00+00:00",
+      "search_term": "galpão logístico",
+      "category": "MALLS",
+      "sugestao_ia": "LIKELY_DROP",
+      "fonte_prioritaria": false
+    }
+  ],
+  "descartadas_por_classif": [
+    {
+      "title": "Parte do piso de condomínio desaba na Vila Formosa, na Zona Leste de SP, e 26 famílias deixam seus apartamentos - G1",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZVlRc1hCRTN0WGlvOFZaLVpURkJGY19HVlRBaFBnTW9tODlpVWE1QlgwWEMtZGZYNjJtS3ZYX3BlWU1jSklkVU5oa2FJZVBmQVd3WUFEalJRVzlOV1pxdGpTd1RDNTN1c1NLR2ZXYWlWaEFHYmE4cDRuX1dVWW43bzZ1MGw0MHU0cC11ZXdwYkhRRkpYektaZ1NFaEFJMUdhNTR3WWoxYUQxbF9Wa1JoamRBQ1g4LVdFaXpxZEVDZzVHWEd5SkhrWGM2Tjd5QkZ3WjJpQV9CT3BLcHd2WEtyc3RlRUNpdjV3QXBBaElhcGQxNEtpMDN0Qnh6WTnSAYsCQVVfeXFMTkRaYkJCWEpQZHktMkxVSk9aeHR2TmkzckgwTjdQRloya0hHbFUtMERWaHk5RzFYZlluZXJUWVIxYUNaN0gyWVhranBodkJxMktBd042VXh5RGlIN1JBOUpUVTMwck8wdzh2Mmh0RTlVOExWV0lMc2VSUzJZMEc1cDBzTXVHQnF2TE41bEpjblhMR2xnanpnNlBDeTBEQnFZSnBwWVJsT0Y3ZXc3ems4RDlmRkpIUFRuOVhwdHJmS0tnRldjS3NwVjZYb2djU2tYNTlVdWZYOExjSDlWZEZkWURHU0FNWWNEUGNyenJibUlzLTlSNHI0OGlzcmZqUDBiOGE5bXMzTEdoeUtB?oc=5",
+      "source": "G1",
+      "pub_date": "2026-12-20T16:27:18+00:00",
+      "search_term": "imóveis residenciais",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "Desabamento na Vila Formosa interdita 29 apartamentos e deixa 26 famílias fora de casa - VEJA SÃO PAULO",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSmxFenkyUmNPMGlKVEN0M3lzanRIZDVsNnU1U0VZWTYwdEtFMWxtcXVtbFlPYTJxcFRfMS04OVRfekxJMjZicUdmM2lXcG5abmdDMkZESHd2Qm1IVWV1WGt5OEY4SVNLTXRsQkQ5WVZ5OTREZkRoclpUVXJGZy1VVnc4TDR2UThQZVJjMlhNY0drVmRoR3FhNXZheHRfWjd3cGMwMklCS3ExX0pRZkNGWG92WnRCNXUyTE5oY3NkWEc?oc=5",
+      "source": "VEJA SÃO PAULO",
+      "pub_date": "2026-12-21T12:14:21+00:00",
+      "search_term": "imóveis residenciais",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "Minha Casa, Minha Vida: preço dos imóveis já se aproximava do limite permitido em várias cidades - InvestNews",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRGNLTks4ME1IaEdYU25MS1phajh1OXJhdGtHcE5BUzNNZkZwM0pvV00zX3dWZm8zNWg1WG1BaWxYam1seFI5d2xET2s3bUJOQTZiOVB5X2twRWxCVEFlbWV2X1FRbTdIeFFRQzc2cndRbGlsNHR4R2h4eEQzaHJvdWplSzBrcW1fZ0NVLXJlTFZ2a19rWnpjRTZ2ZXc0MkdhSXA5SFFUMHVoWW4yenhUcjdSVDVKOUZXZFhMZ1dVRGtRVVhYQ09UMFFR0gHPAUFVX3lxTE5FcmZUV09YUVBKdnFjRURkTTVvTGZlUlhTcFVYN3AtSGFFU1VlTEFmOHVDNVZ2ZzFUY3ZoanVieUhCM3JTaEZYcWY3d1B3SFpud2x4Vk5mWG9STmM0dmtvUnRqdDc3STBzSnJzX3hONUVab0hPWDdrS0JQRXdaT1dmLUk2MzhWdUl5ZHdDZjYtS3VzeHJDamMyRngzS1ktOENkWE1hZkdVTEpEUm95MXpLTnZfdk1KdVlpNDZrN1JfclZZUTNtYkJXalBUYVhiNA?oc=5",
+      "source": "InvestNews",
+      "pub_date": "2026-12-21T13:54:35+00:00",
+      "search_term": "imóveis residenciais",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "Casas de R$ 13,5 milhões no Ceará vendem 25% das unidades em pouco mais de um mês - VEJA",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0lUeVFjczd4c2xfaVZhMUxqaEUzbjlHMkNkUWNBblVxVC1UbzRpQTFwYkFOSU5IZ0tILVhFUlk0cVVxZnlfc0o0c1lMZWtNdjBHUHpmT1kzRDI2N1FZMzVWakE4b0d6bFo2Y2RsQUdxc1JidzFPMUxxNU9oSEEzR25pNWpob3FRRHhLcGh4ZFlRUG40U1liUUhSektyMUNVMVBSUFhET08wQTM1azNRRDA2Q3g?oc=5",
+      "source": "VEJA",
+      "pub_date": "2026-12-21T16:25:11+00:00",
+      "search_term": "mercado imobiliário residencial",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "Crise das Casas Bahia coloca R$ 7,5 bi em vendas em disputa: quem pode ganhar? - Exame",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUWE3LXdfaTlpRnhaT2hRdWdQcDV4T1lQLTJOT3NVb1pELUQ3QmprcmhSX2EtRXRSZ2hac2oxdUgyZG5qMUZwZVZ1X05aUlpteHViMWZUZEg1VXBiQlpPbDFOSWJINm9aUHV4dUZBWW55dWllUVVXcmVBem9VX2RJZnc1Tk03R2ZFMEJSU1FUbjFxUHpPZ1hkV3FZeGJmZFIwNFVCbzlhRHVJRDd1MEE?oc=5",
+      "source": "Exame",
+      "pub_date": "2026-12-21T14:49:10+00:00",
+      "search_term": "mercado imobiliário residencial",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "Casas Bahia fecha 299 lojas e vê vendas despencarem; XP aponta oportunidade para rivais e ações caem - Estadão",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWkRlamFCWERKaGQyWUc1cHBvamI1RmhTZzFyQTRQNDRmV201NGlOaU0zZjhyanM3TGFzT0VscjVfSjJ1SUVWd0Q0Q3Q2eVlYWFNhVnJqYVVtSzRVNE12M21EWmtla1Z2cEMxeXJvOHZZZm53U2VOODM4Q00wUUlpZUZuMjBXUGRRSDBPbzRYTE1helhiRVNYUzQ1bnpOR09QQXVTV0RrWDE3ZVVFM0NoRkk0bTQzaW9aVlo1UllRbXVYTjZuMkhiQ0FqRFpSbjB3QW04TXFfZVdOVUJUaVHSAeMBQVVfeXFMTm53bWoyUlYwLUgxZ2c0YUVZUnR1MEF3MVNrcEVmV2VOS3ZWMTRwT2M0VUt6cDl0VU8wVk91ZWctUlF1d2FzcW02cGI1SXNET3A1RFhhb3JWT0EyTG5FM0hXSDdZbm13NWdTVm9EU21HeWw4WVlEdkNfMENOaDVVTkt4MDgwMXhWOUVNcC1CREtHdWhaaXdCbHJjWGl3amF4MFZVZHFOQ0JxZGtDMm9oQ3UzVDFHZlBncVlsaFE4OTB2UWZBMFp4dkI2LXVscHF1SklycHVmbmdoOU9NamhvYTM1U1k?oc=5",
+      "source": "Estadão",
+      "pub_date": "2026-12-21T16:21:39+00:00",
+      "search_term": "mercado imobiliário residencial",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "Casas Bahia enfrenta prejuízo bilionário e abre espaço para Magazine Luiza e Mercado Livre - ADVFN",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV0M1cnhEMGFrSE5OQmI0dG9RRVhaSHl2OTE3RVNPMWFZVTZFVjdsODFsSEp2OGhiS29JTmhobE01ZFZpWkE3Nm5mbVdYMlNiYUtYU1VVeWUwVDdVcjNFY0RPd3NURjVzRV9sZ21lR1lwWU5teV9JU0Fpbk15NkpQY2VyNGF3SEVIX1VPVFlOWnozbmRRZGZ4ZWVRcHhrUkVibHN2VGd1VXFjVUY0aEszYk85SEdYNWxaajFuVTBkSVBubjRl?oc=5",
+      "source": "ADVFN",
+      "pub_date": "2026-12-21T17:19:43+00:00",
+      "search_term": "mercado imobiliário residencial",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "Casas Bahia tem prejuízo bilionário no 3T, abre caminho para rivais e BHIA3 cai forte - InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ2pyc3ZxVThCS2NyeDFncEhIZ2V4RlpnUFQxa2dyQW1XUFRwdHoySE1veXNkc0o5aE5OZ3Q2UGF3NDVkT3BWVWdsc3E5VklGUFNMRDhjdzc4VVlRZVQtekN1X2huTGt6eFhaa2lDd0Q4alFWSS1mRW10enkxN3ZJdjc1STNNVkdKdExsODFPODBfVzd2eEZuTVZhWXM1Q1pYQnVPV0FadVJycGNLdjhuWWZJQnJIZ05aRTBNSDdOUWpWbDVMa1ZB0gHMAUFVX3lxTFBmcy1SMmFvVzF0am41UnlqYTV1eFpUYlJ4cnlYSFRmM2V4N2kzU0R0YmVoanFaXzBJeVR4eElmRXJRei13R0FsN2hyU19rUldPdk5CYUFuTTFOT3NaOExyeHRBaW40ZnVSWXo5MTk4T3VGbGY3c0xwRlVLbFE0Qk5Ja2YtdDBCbURtZko1X1hDM1VSSzJ5ajNteUpNQW13WTlMUl9OeFF1WjJLS3EyRkJRM0tGMDRsM05RZERIczM4MkZoNlg0ZHYyZnl0WA?oc=5",
+      "source": "InfoMoney",
+      "pub_date": "2026-12-21T13:14:34+00:00",
+      "search_term": "mercado imobiliário residencial",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "Casas Bahia (BHIA3) troca diretor financeiro e anuncia mudanças no conselho de administração - Money Times",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZU5qWHg3SUVNdDV2Wm5PV3FpYTNMbEhHdkh0SE5raVFYRVROTHFSV1l0TDlxdENYWHF2aUpMbVB4TkFZMFVrQ2hScExyYTJHcDNqdm5ERU12dy1Qek43cTVJRmlPVERheFFTUEVVV0dxdFFMWjF2aE1FQjBsYjd0VVJfZWpYUU5RSThrUF8zSVpIV01TTVI4cW5vamVZOGM3R3JieGtSSlRkYzBfZHpRcGtSQ1pPRmNJeG4ySjVfdWpFbTlM?oc=5",
+      "source": "Money Times",
+      "pub_date": "2026-12-18T22:46:00+00:00",
+      "search_term": "mercado imobiliário residencial",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "Casas Bahia troca CFO e nomeia Frederico Oldani em meio à recuperação judicial - Exame",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMGs4OGZua1lJWUFWMVFiVFZKeHpNMUpKSVA0a1lLR3ZrX200ZV8tTmxCQjN6c3VfSGxvYmNJWUpjSXBTS2o0M2xWVlhiTm9tM1B3U2pFX2lkbVItNFJnTHM3TUdhZC1qd1RDUzlYU2tnRmo4cnItVzlVcnRqVjVueTJqempublNmV0VGNnBqNi1XRzNQQ3ZndF95UEx3ZXEyc2MzUklpNEtlWEN1MG9pc1Rlbw?oc=5",
+      "source": "Exame",
+      "pub_date": "2026-12-18T22:07:53+00:00",
+      "search_term": "mercado imobiliário residencial",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "Com foco em bem-estar, arquitetura de Goiânia ganha destaque internacional - G1",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQlpkeVMxY1V6OGphSjdWMzFJTm1HZzE4OXBFdE9QZmpLeGNnelZJVjRKemZkSGpSNnh4Ry1naVN1emdTV2UyeTl1OF9FTHFoMmZCOF9Kek1VdXFxVE11TFVKbjZzM0hIeS1oRE5WZTA3X2h3bXJFMVhCUTl0b2V5NmdNN29kYzF3enRPZTJqSE44UzhhSlg3RXNKSUR5d3VsSXlQek1kRzNNZV9nZWY2eHJDUVR0c2ZLTmRqZUY0RzlMWlJfamFwU0FBVGFKR2lxM0VMeGN3UDFYMlVSYkdPcElNN09KRXlzdmJDQXluLUhfd2d6S1k4bk1n0gGIAkFVX3lxTE5mUTJSYWVVcDJuTnhBeXRSTGxaNnFzT3hnV0dIM19wQzBFbWlsa0xaeUx4RkpPdWxQTVFzUXh5VHFGV1FiaHdna0p6T0M0VnhZWW9yQjJXMlJ3S3NVMG5MN18xSm83SGRWNVVhbTFDdVZnX1NycnptSW5vcjlvbmJjdEZHU09HREFmc1g5VXlzTGtGeUR4T3VhUE9FQ3RhT3NtNU9lVG5TZUl2WXFxVm9WQkNMNnRnRlFTQnJXM1hHWXIzR0IyZkt2QnFjc2VIMTZQUlUtUVphN1MyMUh2VTl3a21aY0syaDBDbFBHMVdRX2dxQlFWVHJpbFo0YVVXNk92RzJOMmFjQQ?oc=5",
+      "source": "G1",
+      "pub_date": "2026-12-21T11:17:13+00:00",
+      "search_term": "mercado imobiliário residencial",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "Casas Bahia: prejuízo piora 802% e vai a R$ 4,5 bilhões no 3° trimestre - VEJA",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWEhhd1ZHZzExWkp6UmNmTzhLY1A0ZG1uamVJcVNNYXQ1a1JNMTFIa2c5dE5NNHZ4UFdmNlJqYkVCUjY4d0NRLTEwOFRfU085YWFHSGZNVEZPd1pjc1pRSTlBZ1JORGJPd0hyTlJ2LU5MS3YtbWNWYU1hWjBRQjJOd2VXYmRmWXo5bTgxaHU0eTdieUI4TUpvam9GSXY1a2hkOTcyUA?oc=5",
+      "source": "VEJA",
+      "pub_date": "2026-12-21T12:17:50+00:00",
+      "search_term": "mercado imobiliário residencial",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "Mansão de ‘Esqueceram de Mim’ e mais: quanto custam as casas dos filmes de Natal - InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc0ZkOHpOa3QxVTkxd0lKakFJQ1RsWHF3VlBla1YwbzhVeEQ5SE1KZ1JTR25kX0hxbmhpMjI2RlF1N2tINWJZVTVwWUgwaEdya1d5cXJaTzV4OHdKOVVkV1RSX3FiaG5BdWFDc1JRWkZfYWdHdlg5TTY3cVlIZ3Z4NjBkSFNpdjRGYmZVcUI2UFZudlJjQzBYYllEMjR6cmVTNWcxSnZBcl9ieS1lTm1xeUNVTWk2NUFWUmhHSWpPajVBSTEx0gHKAUFVX3lxTE9kNEYxclR6eXI1X18zd1RhUGNlS1VHcnFaSHpBenJsNlgzbHk2VEVoSU1jNmxWVmVjS0RJSGc1NXZCUzJGS1FOZmhUb280TlA5Qm40SnJkSGxyM3Q4ZjBxcFlZNm5SYTZzY08tNThGRmE4RzNwY2FIa3ZhSTN1aS11Q0VTaGdlbmd5eHhEWkhmVU1UTE55VzctcEpnU1pDajY1WkxLR09ka0RGM1hLT21TemRvejJfVENiaFVUVUpWbHpHYjNObkhQdmc?oc=5",
+      "source": "InfoMoney",
+      "pub_date": "2026-12-19T14:34:28+00:00",
+      "search_term": "mercado imobiliário residencial",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "Grupo Casas Bahia tem prejuízo de R$ 4,5 bi no 3T26 - SpaceMoney",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNmlNcFhVM3RSVU81cHZKWldiY2VrS2Z2QnJMc3hFdU11NzVVQXhZXzYzQzQtRlhoS3lMdk5wS0VTbXpoV2NfZHg2TEpILXl5LV92SmNIOUs5b3hpbHdOb1NSS2NXdzF5NW1iVEpDeFp4WTBWYUtKZE05emhOLWdZTU1VZ1JhVU83NlE?oc=5",
+      "source": "SpaceMoney",
+      "pub_date": "2026-12-19T01:03:00+00:00",
+      "search_term": "mercado imobiliário residencial",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "Grupo Casas Bahia altera diretoria, conselho e comitê - SpaceMoney",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY2REZEUtQkM2ZUVvamVUcTBWanktcHJQNDVUelFIYThqbXRyYWM2aHdRUGhLVHNSd1VGQnltZl9ubUYzSldOd09mVU45MGxYbXRqdUtFVTRySmV3UkF0Y28yNmFpMlY0Qjl3TEVBc3FmNV90NVJYVjFZcmdjOU9Ic19ISkRRMWxhTGRkeVp5MWlnWG5OZmE1RWE3b2RqUDUwMmZN?oc=5",
+      "source": "SpaceMoney",
+      "pub_date": "2026-12-18T22:03:00+00:00",
+      "search_term": "mercado imobiliário residencial",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "Lionel Richie faz show único na Sala São Paulo com repertório potente e atenção especial a fã mirim na plateia - O GLOBO",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUEMyMmxac0E0cGlQeXAwUlZodVZEbU4wUXV3NzlMWThDcGF4RkNSSnU4VFBCbjRWQ25LYjRmaGtLQjVEbmpfV0l0ZE44VVRkQWVBbzBnRHg1MjRWZmlPSTlPVWtSd3FyeHpybENtelZTUmlwWnFoQlpFNmQ3TXVmaWhYeFRfMzFkX1NnR05ZUjJjU05HTTR4UjFsR0twZVIwUnlYZ0ZzemJPMWZNVGRQQTZWVFFUSGl5aU9wT0ZPMVZmbkdaVm1Sd0I4N3VnTm5CVmpsYVhiWmhNUEpUMGVYQXQtMk5ZWkhzNEk4dFBIcDFaeXU5MU82ZjhPUHTSAYsCQVVfeXFMT01weTh5QUZfVTJWeEh6TmhlUWJrdDl5T2ltLS1sbnZvQW5OOFhQVmtBVndyYno3dG9IWGt4d3pqenA2R3RYaXpRNC1GckN4bW45S2s4Znl5a0MtejRiT0VvSnpEbm9oWWlpQlExcmRfU0FzLWdJc1VKWVJYTktBSkNocmgyLTAyYy1vV3pISmJaaGdROXMtLWpWTlBmb2dRaDJ4NndUdUZrQ2N3bzJnOVdRd0RjNDdvc0wzTjEzbm5rUzdKdlhGejc4bk1LenFfa0FNUnFQdldCaHhZOXBvSkZ5dTA3MVJHclVPSkw1dHRydERrVVk0akJhclgzcGhfay1mZHhPUUF5M1BF?oc=5",
+      "source": "O GLOBO",
+      "pub_date": "2026-12-21T14:15:01+00:00",
+      "search_term": "escritórios São Paulo",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "FIIs compram recorde de R$ 32,2 bi em imóveis em 2026, com galpões em falta - InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTlowZ2o4a3h4VndQNG5fc1Q2LWhFU2tfQkVSdm4wNHMwa0VhdDh3S3BZR3ZHM3JJTTc1Q0MxdTBON0syS0NoZnM5QnBURHEweGVoNnZSZHlTSWFpQVJGbTdSTFRoOGloQ3I5dWRXcVdaSHQ1QnBjbXFqNHU5aDg0RW92SXMzb1dvYWJhekItR0VyNFRhcWo4S1h5TzlyRGRZaERiNkI4N3lOalNUd3E3VEVnN3TSAboBQVVfeXFMTjhfdlcxb3lXSWZVRnV0S3IzNkxzb1dMNTVra3RIY0lmVWo0YXdMNW40TkNSbmZXbnpMQWpqS2tXQzZVdFZIY2Frb25mS0Zyai10WjV4LVdHRXRRVUgwNXpzNXgydnVmN3cyQkFDdTMxOF9wTEdVQlVTUURfLXAyalNqbnRXaHNSZGFXTFU2cTdqV2xkU0JTWXpDdjJxT3A5UTZBSUhiZ25MOHdmQVhhbDdtZWtnQUE5UUt3?oc=5",
+      "source": "InfoMoney",
+      "pub_date": "2026-12-19T17:24:36+00:00",
+      "search_term": "escritórios São Paulo",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "Painel: PT defende escritórios da Presidência nos estados para negociar comando de autarquias - Folha de S.Paulo",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUDJxcmRxN1E5SHFwYUxWZC1Lb0cyczllcWNCR3I5Uy1VTjlLY00wX2dmMk5QMFJpSUFMSVE5Z0VYRGtVYjNyYWhfemJqRk1pbjk1RHJ4bC1Sa0hUVklCWEROekpWTGp4QktXOEI0U0lvbkltZkxrZlQtWVZYamlodU5Tb2dYVWFpYjNmeUg1N1kzb2hxbDFmUVBBUFJvVlJPbW9aakh6aDl0N2FsTnRDaElRM19yUi12clFSLWU1bXB3NXRGWHRTX1B1amtmMWRQeHJsNHJ4TFAwVkln?oc=5",
+      "source": "Folha de S.Paulo",
+      "pub_date": "2026-12-20T09:00:00+00:00",
+      "search_term": "escritórios São Paulo",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "Como incluir a IA na sala de aula preservando a decisão humana - Valor Econômico",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTjBzaWFOU25hRDJRaGl3dGJrUlhwa00wN01PeEM1R3FlTkltY2pkbWFKc2tuNFdpLWpSSnF4WE00QzNEb1dTc2dYcEpCQUFocmNZZnJ1S2ZNdFpnc1dkSFVKLWx2OVhaUDMyVzZWMEJadTdmaVFibjE1S3VZWW42WjYyMmliQkRsRnBFVUR6dUxoODdjMlFjSHJCQWlJQm1kWWZpZXI4TUc1RkloN01wclZXZm90Q0pPeFZjR9IBywFBVV95cUxQMDlpUk9Xc2lBOW9pQ29fTjltVFZwY2tQUjEwMS1Dc0dWOGdKXzJ2Yml1cTBld1ZESmF3a1lnRnpia3VxeGlyUXVzZUlwQzVtcFNWLTdNWWM3dXVEUmU2UnJvUHR0Z1JFMnVTZlI2YjZnbkViNXVqNjluOHNOWlk2WFdzZVN0MGx3bHpaalFmbkRvMFhIYXBrY2xWTndlZWdHZnhQMjZCcmpFLWNMLXlJVldURDRuczAtcDdFLVVTMFJNc3BVRmwwWkI4SQ?oc=5",
+      "source": "Valor Econômico",
+      "pub_date": "2026-12-21T08:00:00+00:00",
+      "search_term": "escritórios São Paulo",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "O escritório de M&As que escolheu ficar fora da Faria Lima e se tornou nacional - InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMlVwclIyMER6dmo2NFJtRkNhT3AzMzVQRG1pUE00MnRDNUtycERRdENscHgxRlFrSlBUQW1UZjkyb1NiS0RPbDVrUGhrd0VhWnZQcFdUOUhLNFN5TGVKeGV6N0g4MUlGVE1uOF9vdE1VeEhPWDkyNmFYRENwdUV0amZKSU54TTQtLUFBTWxXU1ZKLVJsOUZkV2w1RnUwWDl4X3ZjRDlvbGZ3YTI1MC1BMTh5ZEdXOTVK0gG-AUFVX3lxTE9qVHdoWlVRZXFuVk9uNFF1X2VoOGZDR1I1NXJzWEtPQTZscDFtd3Jienk0ZEp3bGgxRmV5eFhFcmxBdTlqSm9PcUhEWFJNWHNPdEZZT181LXRmZ2RuQVhWYURMbGk4SGJYNFFIdWNaUVI5aHNTdnZlWm5mdEQ4ZXBBMzY4TDBsWjhuTk9SVVpIMlRhOG0tZ21HT3B1bHN6WHg0bXdKdXAtX01KZUttcDdPWGkxYVdTNGlGVElSUUE?oc=5",
+      "source": "InfoMoney",
+      "pub_date": "2026-12-21T14:12:10+00:00",
+      "search_term": "escritórios São Paulo",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "Escritório de veículos é investigado por vender consórcios no lugar de financiamentos - G1",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPcWRCZzZPb1puTDF3cHI4YTdyM0hPR0wyZFF1VzJkN3Y3RFpiME5HVWt1Q1owdUtrMTBGN2dGQ3FFcGhsWjF2YV9kMnpmY3p4MGRFaFNJY3NtS2JtSFZtUGRoXy1UTUQ2Qk9WTURiVjN1dldfN2lJbmJrWE45dDIzakJyaHpyUUljNmZ0M05CTk1fVWsyR2V5UEYwYUpxVGlWMXZEYnBJZ1phZWZjcXR6TFRtaHdSdDUxbG5ETHZpN1JveFdFSG9US21VVEZVcnBQSjhXRUxBTy1YOHhYNGhEYkJfZndvVXlfZU8yVnFrNDRZbTkzUDlrU3FtVEtVei1qZ0dTLXVOVEpQbEVjdzlBRNIBnwJBVV95cUxPblVzdUVkd1pYclJFTDkwTlhta0NBN2xjUzV3a0dBNWhDWTNtS0dRbkg1Uy1PUWlfOTB3Y3JQOGlwN2Y2N29Ud25NN0t2QW1HdWZXdGgtVC0ycDl1dkJaU1JWOGFjRVhkWFVyU2FYbEJyblJNM0lJZGU0MzBlVUhfclFQbHBsVTBhV3p5emMxZFJrbVZma1BOQmtFTlpFMk5qMTI5cHlFZGZ4WmFQNVEwbkgzNHJZWkNzeUJaX3NqX2RYeHloZHhieU4tMHh2YUFCd1ZyYkw2akEtT3VxTzhXbjBSRERfWlVPVUFMaG1SNGJqRDVabHdJdTZlMTA1SDVuckdFa2dDcDhnOUJXVVpvalY0NGtGV0lhZTh1M0g3RQ?oc=5",
+      "source": "G1",
+      "pub_date": "2026-12-18T23:19:54+00:00",
+      "search_term": "escritórios São Paulo",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "MadCap, do ex-tenista Bruno Soares, lança assessoria e mira R$ 5 bi em 5 anos - InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSWdaSWpOWVoxNXFQX05KY2ZQem1lV185MUljTWxpX3hGSUxjUHFpbE11bjhjelplN2VDeXZzRndXMnNRX1RYc1lUajNYNzlKYmNxN0gzYlVyTkJHZFI4WHhvb3hWTEo4OWdzcXBoOGJKRm1WczJTNWs2aUxNLXNFOEVfRHY1dE3SAYwBQVVfeXFMTnp6MVhsY1N6MmJrV2Q4M3Z0N29UaTFGUXgtVkU0bEQ0V3NGOFNCMU9CcWd6dWdDakU5bHJFR01rU1c3bEozeERabUxRY1FHd2l1NnMwWERpVGNzMTF5cGpxdFo4azAyWXZTNmNYYmZQVE9QVlpVTVoyaldOWkItSUVHRkxjVjFfOW9hTHY?oc=5",
+      "source": "InfoMoney",
+      "pub_date": "2026-12-19T17:41:40+00:00",
+      "search_term": "escritórios São Paulo",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "Erika Hilton disputará prévias do PT à prefeitura de SP e buscará apoio de Lula - InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSUNVNTliY1U5eEQ0T09QUHlwX0xsUkhUZGJudmJHcXFVcmxLQ3JtNjFYdGF4SGR1Xy00dFBaUlo4ajlNR3B3dk14bWtOR0txek9TcjF3bWM3bUt2SGk1WkJDekN1OHU4dmkxbE16UWRyd0gyNlAxN1ZQYUZDVzlqaXZCZHRzYl9XcF9IOHBDVUNWYXI1WV9yRU5Sd3FjVndxZk9Qbm9PSzJENWFpenRWQWUzZm5tUU1HWFHSAb8BQVVfeXFMTXh5SF83R3JQakNnRVhDbUV3U2EtSlRPVlhEV0swSXptWW15YWxpZnJ0SHNmQmRodVNjM2d5eUxOYkNLZzQ5dGpYZm5GcHd1YzV3c3RGSVczbnhHbWVzZVZ4ekE3Z0FPcldDMXJHTF9IRkhVM3F5OEtpMzZkR01zTjh3eHAxVktOZFJTcklzeVNRenpiMFQ1ZkVMdFNMSHlVSEdXTEFDZVQwUEZ4MTYxOHBwaDlVYTBpYm1USWxrX3c?oc=5",
+      "source": "InfoMoney",
+      "pub_date": "2026-12-18T20:42:46+00:00",
+      "search_term": "escritórios São Paulo",
+      "category": "DESCARTAR"
+    },
+    {
+      "title": "Grupo Corpo e Filarmônica de Minas unem orquestra e coro ao vivo para transformar sala de espetáculos em 'templo' - G1",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQUJ0OXFtN3F2RmllNDFYMExwN1lJQUlMbm1kSGRJT2hKTk9TTXdLcjItUVZuQ0FCMVRzXzgyTFVhVm5SZV9WOEVVQnRDQVU2RXhaVnU2NTkxT1ZnSkZ1eGJ4bjVMZloyT2pWU2NrTjBRLTJtdDRPcGhuc2Z3MGdVV0tmQlhNQWx3bkFPVUk4a0xlNHBGbGQ1NmhRZmpjaG9JbjB0MzE0TjVmWld4TzFnbFI4N3dXR1Z4ek9pWFFFWHppbmQ2S2VYS3hXc21UUlZkTUdCV0pFaEdfeGcxTlJnbUF4aWxSRVEyUmtjWUNpQ2Y1ZExNUVBGS1VNMUlfTU3SAY4CQVVfeXFMUG50dkpHRHliRHF3UzFCaTBPYi1ObWh0MTUtRDRRM3pQOEswRUJLMWJtRHFadGhHY3U2alg0dm0zVW9NRUIwQTZyS1p0dVEwSmxldUR1MEhRQ1o2V015aDl2RjNIWjlpMDlYV3lRejM2NllZTE10cDdlYUp1UVJaQy1GN2hYUEVjZzdYWmUyd2tnS1VTdG11cW5rVDVMNjBucTlxeThOcHFrbTFjSXRMSlhhMm1fNWg3OHpUenNQeFZFRGE0bU5LZ0pBckZCTWhHcFNJdGIzOEMxRktPSnA3WHJfOGU2Nzlna3NKQVVzTTNwZmdCV1ZhRzBDMlhKVkxmWktQOTZ1ZG9IT1dSZ0JR?oc=5",
+      "source": "G1",
+      "pub_date": "2026-12-18T20:54:11+00:00",
+      "search_term": "escritórios São Paulo",
+      "category": "DESCARTAR"
+    }
+  ],
+  "descartadas_por_ia": []
+}
